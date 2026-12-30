@@ -1,0 +1,12 @@
+{
+  "name": "dz-kit",
+  "version": "0.1.0",
+  "description": "Validate Algerian mobile numbers and format dinar amounts",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["algeria", "dzd", "phone", "validation"],
+  "author": "youcefzwawcha-dev",
+  "license": "MIT"
+}
